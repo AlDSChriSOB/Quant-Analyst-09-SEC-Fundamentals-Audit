@@ -1,2 +1,4 @@
-# Quant-Analyst-09-SEC-Fundamentals-Audit
-SEC filing data quality and traceability.
+# SEC fundamentals quality audit
+Audit six Apple annual USD US-GAAP tags from the SEC's [public companyfacts API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces). Five fiscal years with 30 tag-year records are reconstructed with first eligible filed values and latest available by 2025-12-31. The latter date uses an inclusive date comparison, not an intraday assumption. Only annual 10-K or 10-K/A filings, annual-duration income and revenue, point-in-time balance sheet, and explicit USD qualify. Period-end dates, not filing fy metadata, identify annual records; repeating the same value in later comparative filings is tracked but not treated as a revision. Accounting reconciliation passed in all ten year/view combinations. The endpoint is a downloaded historical filing index, not a snapshot of how the API itself looked at the cutoff. No cross-issuer generalization.
+
+Run `python run.py --test` offline with Python 3.10+. For live replay set SEC_USER_AGENT to your real name/organisation plus contact email and run `python run.py --refresh --test`. Review `results.csv` for original and as-of filing dates/accessions and `provenance.json` for provider and checksum. The complete companyfacts source JSON is not bundled.

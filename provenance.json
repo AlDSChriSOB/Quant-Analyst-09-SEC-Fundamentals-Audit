@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+    }
+  ],
+  "findings": {
+    "annual_tag_rows": 30,
+    "fiscal_years": 5,
+    "accounting_identity_checks_passed": 10,
+    "fiscal_tag_values_revised_later": 0,
+    "filing_comparatives_audited": 24
+  },
+  "limitations": "Apple Inc. public SEC companyfacts, dates 2021\u20132025, USD, annual Form 10-K or 10-K/A only, one sample issuer. Date cutoff is inclusive at day precision, not an intraday threshold. Earliest is the first eligible observation in this downloaded SEC endpoint; corrections to the feed itself are not historical API vintages. Later comparative filings are audited, not naively grouped using filing fy."
+}
